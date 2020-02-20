@@ -2,8 +2,9 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, pimary key      |
-| name            | string    | not null
+| name            | string    | not null                  |
 | email           | string    | not null, unique, indexed |
+| cash_balance    | float     | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, unique, indexed |
 | created_at      | datetime  | not null                  |
@@ -15,7 +16,6 @@
 | id              | integer   | not null, pimary key      |
 | name            | string    | not null, unique, indexed |
 | value           | integer   | not null                  |
-| cash_balance    | float     | not null                  |
 | high            | float     | not null                  |
 | low             | float     | not null                  |
 | created_at      | datetime  | not null                  |
