@@ -6,22 +6,30 @@ Component Format
        * Footer
 
 Components rendered according to route
+
+### Splash page
 * /
     * Splash 
 
+
+### Login/Register Form
 * /login
     * SessionForm
 
 * /signup
     * SessionForm
 
-* /account
+
+### User's Stock Porfolio
+* /portfolio
     * PortfolioSection
         * StockIndex
             * StockIndexItem
     * BalanceSection 
 
-* /account/transactions
+
+### User's Transaction Log
+* /transactions
     * TransactionSection
         * StockTransactionIndex
             * StockTransactionItem
