@@ -1,0 +1,5 @@
+* [MVP List](https://github.com/henrytan0705/TTP-Fullstack/wiki/MVP-List)
+* [Schema](https://github.com/henrytan0705/TTP-Fullstack/wiki/Schema)
+* [Sample State](https://github.com/henrytan0705/TTP-Fullstack/wiki/Sample-State)
+* [Frontend Routes](https://github.com/henrytan0705/TTP-Fullstack/wiki/Frontend-routes)
+* [Backend Routes](https://github.com/henrytan0705/TTP-Fullstack/wiki/Backend-routes)
