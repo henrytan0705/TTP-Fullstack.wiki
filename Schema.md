@@ -16,6 +16,8 @@
 | name            | string    | not null, unique, indexed |
 | value           | integer   | not null                  |
 | cash_balance    | float     | not null                  |
+| high            | float     | not null                  |
+| low             | float     | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -36,7 +38,7 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, pimary key      |
 | stock_name      | string    | not null, unique, indexed |
-| amount          | integer   | not null                  |
+| quantity        | integer   | not null                  |
 | current_value   | integer   | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
